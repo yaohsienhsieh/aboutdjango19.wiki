@@ -12,4 +12,6 @@ source bin/activate
 
 pip freeze
 
+pip install django==1.9
+
 
