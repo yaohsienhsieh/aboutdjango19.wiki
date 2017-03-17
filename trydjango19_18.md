@@ -25,3 +25,8 @@ django-admin.py startproject trydjango19
 ls
 
 cd trydjango19
+
+python manage.py runserver
+
+python manage.py runserver 8888
+
